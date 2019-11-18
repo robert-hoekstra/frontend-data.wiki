@@ -23,6 +23,17 @@ Enkele ideeën die zo even te binnen schieten:
 * Waar kwam de meeste handel vandaan
 * Waar komen de objecten vandaan en hoe lang duurde dat om met de boot heen te varen.
 * Leeftijden en locaties van foto's
+* Een tijdlijn waar je doorheen scrollt en meer informatie kan opvragen van de foto's die je ziet.
+* Dynamisch fotoalbum
+* Hoeveel foto's zijn er per locatie
+
+## Soorten Interactie
+* Klikken
+* Scrollen
+* Gestures
+* Knoppen
+* Wielen
+
 
 ## Schetsen
 Ik denk dat ik verder borduur op het programma dat ik geschreven heb in de afgelopen weken.
