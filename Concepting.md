@@ -36,13 +36,20 @@ Enkele ideeën die zo even te binnen schieten:
 
 ## Inspiratie
 ### Pinterest
+[Pinterest Moodboard](https://pin.it/misrfbckg7l4vc)
 ### Voorbeelden online
 
+* [WEBSITE: 1000 Examples](http://techslides.com/over-1000-d3-js-examples-and-demos)
+* [WEBSITE: D3 Gallerij](https://github.com/d3/d3/wiki/Gallery)
+* [VIDEO: Curran's 12 hour D3 course](https://www.youtube.com/watch?v=_8V5o2UHG0E)
+* [VIDEO: D3 full course (30 minutes) ](https://www.youtube.com/watch?v=C4t6qfHZ6Tw)
 
 
 ## Schetsen
 Ik denk dat ik verder borduur op het programma dat ik geschreven heb in de afgelopen weken.
 Daarom heb ik verschillende schetsen gemaakt hoe een interactieve variant daarvan eruit kan gaan zien.
+
+
 
 
 
