@@ -34,6 +34,11 @@ Enkele ideeën die zo even te binnen schieten:
 * Knoppen
 * Wielen
 
+## Inspiratie
+### Pinterest
+### Voorbeelden online
+
+
 
 ## Schetsen
 Ik denk dat ik verder borduur op het programma dat ik geschreven heb in de afgelopen weken.
