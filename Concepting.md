@@ -1,0 +1,36 @@
+# Vooraf
+Om te beginnen met het verzinnen van een nieuw concept berust ik mij op de ervaring en kennis die ik heb opgedaan in de voorgaande 4 weken. De bijbehorende repo's zijn [Functional Programming](https://github.com/robert-hoekstra/functional-programming) en [Functional Applications](https://github.com/robert-hoekstra/frontend-applications)
+
+## Data
+Het is belangrijk om te begrijpen met welke data je gaat werken om een goed concept te creëren. De data die ik zal ophalen zal uit de zelfde database afkomstig zijn als in de voorgaande repo's. Een paar hoofdelementen die opgehaald kunnen worden uit de dataset zijn:
+
+* Titel
+* Afbeelding
+* Direct Link
+* Beschrijving
+* Jaartal
+* Jaar van ontdekking
+* Herkomst
+* Gerelateerd aan: ...
+* Termmaster keywords
+
+De data wordt opgehaald door middel van een SparQL query. Deze wordt geparsed door de `d3.json()` functie. Daarmee krijg je een array van objecten bestaande uit de data die uit de query wordt gehaald.
+
+## Ideeën
+Enkele ideeën die zo even te binnen schieten:
+
+* Wapens over de hele wereld
+* Waar kwam de meeste handel vandaan
+* Waar komen de objecten vandaan en hoe lang duurde dat om met de boot heen te varen.
+* Leeftijden en locaties van foto's
+
+## Schetsen
+Ik denk dat ik verder borduur op het programma dat ik geschreven heb in de afgelopen weken.
+Daarom heb ik verschillende schetsen gemaakt hoe een interactieve variant daarvan eruit kan gaan zien.
+
+
+
+
+
+
+
