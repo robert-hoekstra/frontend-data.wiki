@@ -49,6 +49,16 @@ Enkele ideeën die zo even te binnen schieten:
 Ik denk dat ik verder borduur op het programma dat ik geschreven heb in de afgelopen weken.
 Daarom heb ik verschillende schetsen gemaakt hoe een interactieve variant daarvan eruit kan gaan zien.
 
+![Nested Data](https://i.imgur.com/lLTESqG.jpg)
+![Data Manipulation](https://i.imgur.com/hXLt5e3.jpg)
+![Filter Sort Options](https://i.imgur.com/1cV8MSn.jpg)
+![Selection Tools](https://i.imgur.com/jM7XV3d.jpg)
+![Selection Options v2](https://i.imgur.com/Vjztf2o.jpg)
+![Control Options](https://i.imgur.com/KIuaDm2.jpg)
+![Navigation Options](https://i.imgur.com/QsnqaHc.jpg)
+![Concept Art](https://i.imgur.com/fNVUlZJ.jpg)
+![Exhibition Live](https://i.imgur.com/fM7bzk3.jpg)
+
 
 
 
