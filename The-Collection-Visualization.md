@@ -76,13 +76,13 @@ The collection that can be found at [Collectie](https://collectie.wereldculturen
 ![Nested data in application](https://i.imgur.com/Rf17FNy.jpg)
 
 ## Credits
-Ivo
+Ivo for SparQL
 
-Laurens
+Laurens and Danny for lectures about coding and the product
 
-Rick
+Rick for concepting
 
-TroopenMuseum
+TroopenMuseum for working space
 
 
 
