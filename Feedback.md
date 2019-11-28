@@ -18,4 +18,8 @@ Kris helped me out a lot bij shooting Issues. Those issues can be found here [Is
 * Noted that .DS_Store was still in the wiki.
 * Gave me some examples of how to rewrite code to make it smaller.
 
+# Robert
+Robert reviewed my code.
+* Chop up the JavaScript file in multiple functional files.
+
 
