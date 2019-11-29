@@ -27,21 +27,16 @@ We start by creating the render function:
     const yValue = d => d.key;
 ```
 
-## Create tooltip element
-We will be using a tooltip that works on a hover action.
-```javascript
-const tooltip = d3
-      .select("body")
-      .append("div")
-      .attr("class", "toolTip");
-```
+This function is the starting point of a chain of D3 methods that form a graph in a svg element.
 
-## Set more attributes to make the chart better readable
+
+## Set attributes to make the chart better readable
 ```javascript
     const margin = { top: 100, right: 40, bottom: 40, left: 100 };
     const innerWidth = width - margin.left - margin.right;
     const innerHeight = height - margin.top - margin.bottom;
 ```
+These variables and their values are for presentation purposes. The values are used to compute scales and bars in the graph. The margins are used to create some margins within the SVG.
 
 ## Initiate X and Y axis
 ```javascript
@@ -57,12 +52,16 @@ const tooltip = d3
       .padding(0.05);
 ```
 
+Here we define the scales that are used to place our data.
+
 ## Create group to work with
 ```javascript
    const g = svg
       .append("g")
       .attr("transform", `translate(${margin.left},${margin.top})`);
 ```
+We create a data group called 'g'. With this group we can manipulate and draw datapoints.
+
 ## Create axis and ticks to make graph readable
 ```javascript
     g.append("g")
@@ -74,6 +73,7 @@ const tooltip = d3
       .call(d3.axisBottom(xScale))
       .attr("transform", `translate(0,${innerHeight})`);
 ```
+
 
 ## Add titles to graph and axis
 ```javascript
@@ -104,6 +104,7 @@ const tooltip = d3
       .classed("xTitle", true)
       .text("Aantal Foto's");
 ```
+Append text elements to selected graphs. Add text and position them.
 
 ## Draw the bars!
 ```javascript
@@ -116,6 +117,9 @@ const tooltip = d3
       .attr("width", d => xScale(xValue(d)))
       .attr("height", yScale.bandwidth())
 ```
+
+The actual bars that represent the data are being drawn here.
+
 ## Retrieve imagelinks based on selection and pass them to DOM
 ```javascript
       // retrieve image links
@@ -148,6 +152,8 @@ const tooltip = d3
           .html(String);
 ```
 
+Create or remove a previous list full of retrieved images. This sections presents the images on click so you don't need to present them at first. Saves loading time!
+
 ## Create Tooltip
 ```javascript
       // Tooltip  (source: https://bl.ocks.org/alandunning/274bf248fd0f362d64674920e85c1eb7)
@@ -163,10 +169,7 @@ const tooltip = d3
       });
 ```
 
-## Render graph
-```javascript
-  render(nestedData);
-```
+A handy tooltip to instruct the user what to do and to read data easier.
 
 ## Selecting specific data (enter update exit)
 ```javascript
@@ -187,6 +190,8 @@ const tooltip = d3
           .exit()
           .remove();
 ```
+
+We select data out of the dataset based on the selection the user makes in the form. The property is being used to retrieve the right data out of the filterData set. This data is being parsed to all the rectangle that are needed (1) and the rest of the rectangles are not needed anymore, thus being remove with the .exit() and .remove() methods.
 
 ## Render the whole thing again with selected data
 ```javascript
@@ -256,6 +261,10 @@ const tooltip = d3
       .attr("value", d => d.key)
       .text(d => d.key);
 ```
+
+Some sloppy coding. But what happens here is that the chart is being drawn with the new values, scales are being adjusted. And the titles aswel.
+
+I should've written this in reusable functions but I did not have overhead anymore of my own project anymore.
 
 
 
