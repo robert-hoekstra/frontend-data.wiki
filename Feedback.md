@@ -21,5 +21,6 @@ Kris helped me out a lot bij shooting Issues. Those issues can be found here [Is
 # Robert
 Robert reviewed my code.
 * Chop up the JavaScript file in multiple functional files.
+* Write code into more functions.
 
 
